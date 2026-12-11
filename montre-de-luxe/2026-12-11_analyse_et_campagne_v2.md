@@ -20,3 +20,9 @@ Constats : la vidéo coûte environ 7 fois moins cher par conversation ; l'image
 - Relance image : campagne 120253587437090394 « Montre de Luxe – Image WhatsApp Abidjan (v2 relance) »,
   ensemble 120253587437640394, pub 120253587438790394 – 4 $/jour, ciblage large Abidjan 40 km 23–65 ans
   (sans le filtre « Engaged Shoppers »), même publication image (réactions conservées). ACTIVÉE.
+
+## Prix et message automatique (v2, 11/12/2026)
+- Nouvelle pub 120253587609860394 dans l'ensemble v2 : même vidéo, texte avec « Prix : 189 900 FCFA »,
+  titre « Montre élégante – 189 900 FCFA », message d'accueil WhatsApp automatique + message pré-rempli
+  « Bonjour, je suis intéressé(e) par la montre à 189 900 FCFA. Est-elle disponible ? ».
+- Ancienne pub v2 sans prix (120253587387310394) mise en pause, pour que tout le trafic voie le prix.
