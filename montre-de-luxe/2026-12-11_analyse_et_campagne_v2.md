@@ -13,3 +13,10 @@ Constats : la vidéo coûte environ 7 fois moins cher par conversation ; l'image
 - Campagne 120253587386070394 « Montre de Luxe – Vidéo WhatsApp Abidjan (v2) » – Interactions
 - Ensemble 120253587386360394 : Abidjan 40 km, 23–65 ans, Advantage+ audience, 6 $/jour, optimisation conversations WhatsApp (+225 52 11 00 11)
 - Pub 120253587387310394 : réutilise la vidéo gagnante (publication 918367964685510_122148843477135476, ses réactions incluses)
+
+## Mise en ligne (11/12/2026, validée par le propriétaire)
+- v2 vidéo ACTIVÉE (6 $/jour).
+- Ancienne campagne image « Copie 2 » (120253432984470394) mise en PAUSE.
+- Relance image : campagne 120253587437090394 « Montre de Luxe – Image WhatsApp Abidjan (v2 relance) »,
+  ensemble 120253587437640394, pub 120253587438790394 – 4 $/jour, ciblage large Abidjan 40 km 23–65 ans
+  (sans le filtre « Engaged Shoppers »), même publication image (réactions conservées). ACTIVÉE.
