@@ -1,0 +1,15 @@
+# Analyse du 11/12/2026 et campagne v2
+
+## Comparaison (données Meta, depuis le lancement)
+| Pub | Format | Dépense | Conversations WhatsApp | Coût / conversation | Conv. à 3 messages | Coût / conv. à 3 messages |
+|---|---|---|---|---|---|---|
+| « ⌚️Nous avons sélectionné… » (Copie 2, active depuis le 01/12) | image | 57,47 $ | 54 | 1,06 $ | 17 | 3,38 $ |
+| « conçu pour durer » (campagne Interactions, 23–27/11, terminée) | vidéo | 18,13 $ | 120 | 0,15 $ | 18 | 1,01 $ |
+
+Constats : la vidéo coûte environ 7 fois moins cher par conversation ; l'image s'essouffle
+(fréquence 2,2, conversations quotidiennes en baisse) ; ciblage restreint (comportement « Engaged Shoppers »).
+
+## Campagne v2 (créée en PAUSE)
+- Campagne 120253587386070394 « Montre de Luxe – Vidéo WhatsApp Abidjan (v2) » – Interactions
+- Ensemble 120253587386360394 : Abidjan 40 km, 23–65 ans, Advantage+ audience, 6 $/jour, optimisation conversations WhatsApp (+225 52 11 00 11)
+- Pub 120253587387310394 : réutilise la vidéo gagnante (publication 918367964685510_122148843477135476, ses réactions incluses)
