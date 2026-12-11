@@ -26,3 +26,9 @@ Constats : la vidéo coûte environ 7 fois moins cher par conversation ; l'image
   titre « Montre élégante – 189 900 FCFA », message d'accueil WhatsApp automatique + message pré-rempli
   « Bonjour, je suis intéressé(e) par la montre à 189 900 FCFA. Est-elle disponible ? ».
 - Ancienne pub v2 sans prix (120253587387310394) mise en pause, pour que tout le trafic voie le prix.
+
+## Questions/réponses Meta (v2)
+- Pub active : « Vidéo – 189 900 – garantie + livraison – Q/R auto » (créative 1696901782110551).
+  Texte : prix 189 900 FCFA, garantie 1 an, livraison et expédition gratuites partout en Côte d'Ivoire,
+  réservation = contact + lieu de livraison. 4 questions/réponses automatiques (prix, livraison, garantie, réservation).
+- Pub précédente avec prix (120253587609860394) mise en pause.
